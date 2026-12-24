@@ -6,6 +6,7 @@
 
 | 버전 | 날짜 | 릴리즈 | 개발 | 바뀐 점 |
 |---|---|---|---|---|
+| 0.13.0 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.13.0.apk) | [내려받기](gogo-world/gogo-world-0.13.0-dev.apk) | 이야기 2장 '문 두드리는 사람' 추가 (설정에서 이야기를 끌 수 있음) |
 | 0.12.1 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.12.1.apk) | [내려받기](gogo-world/gogo-world-0.12.1-dev.apk) | 설정에서 이야기 끄기, 임무와 이야기를 탭으로 나눔 |
 | 0.12.0 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.12.0.apk) | [내려받기](gogo-world/gogo-world-0.12.0-dev.apk) | 이야기 1장 '세 번째 손님': 단서 수첩, 새벽 세 시의 섬, 호텔에 숨은 비밀 |
 | 0.11.3 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.11.3.apk) | [내려받기](gogo-world/gogo-world-0.11.3-dev.apk) | 로딩 화면 추가, 시작 시간 단축, 켤 때 드물게 죽던 문제 수정 |
