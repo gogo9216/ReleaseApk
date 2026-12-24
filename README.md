@@ -6,6 +6,7 @@
 
 | 버전 | 날짜 | 릴리즈 | 개발 | 바뀐 점 |
 |---|---|---|---|---|
+| 0.12.0 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.12.0.apk) | [내려받기](gogo-world/gogo-world-0.12.0-dev.apk) | 이야기 1장 '세 번째 손님': 단서 수첩, 새벽 세 시의 섬, 호텔에 숨은 비밀 |
 | 0.11.3 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.11.3.apk) | [내려받기](gogo-world/gogo-world-0.11.3-dev.apk) | 로딩 화면 추가, 시작 시간 단축, 켤 때 드물게 죽던 문제 수정 |
 | 0.11.2 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.11.2.apk) | [내려받기](gogo-world/gogo-world-0.11.2-dev.apk) | 번쩍이던 호텔 승강기 바닥 수정 |
 | 0.11.1 | 2026-12-24 | [내려받기](gogo-world/gogo-world-0.11.1.apk) | [내려받기](gogo-world/gogo-world-0.11.1-dev.apk) | 번쩍이던 수영장 타일과 창턱 수정, 사진 셔터음, 고고 호텔 |
