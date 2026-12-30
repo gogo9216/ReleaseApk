@@ -1,0 +1,5 @@
+version=0.32.0
+code=61
+note=같이 놀기에서 방 이름을 골라 들어가기, 내가 연 포탈로 친구도 들어오기, 켤 때 새 버전을 확인하고 받아서 설치하기, 주차장에 자율주행 테슬라 8대, 나갔다 들어오면 차가 원래 자리로, 시계 아래 임무 창 없앰
+com.dolphysics.gogoworld=gogo-world-0.32.0.apk 46905401 bc7ba4aeab0d7ac02fa7ae7b53c4efc7e21bb724faa2a2702b338e1706e2a4c9
+com.dolphysics.gogoworld.dev=gogo-world-0.32.0-dev.apk 46904633 f63b312e065cae64dd85ce4927f85818bbdb391658f54590cdbb6ff2c886e08d
