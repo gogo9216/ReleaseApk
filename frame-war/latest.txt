@@ -1,5 +1,5 @@
-version=0.10.0
-code=18
-note=화면을 전반적으로 밝게, 구역을 열 곳으로 줄이고 지형을 불규칙하게, 앞을 가린 건물과 수송기가 제 모양대로 비침, 개발 버전에 카메라 시점 단추
-com.framewar.app=frame-war-0.10.0.apk 22218797 3037df7d9a6d0a10e0fc272e6f8a78c9c028e54ac5402cf18b2f48224b595cfe
-com.framewar.app.dev=frame-war-0.10.0-dev.apk 22135337 70e062f6e329efd7970dea294d75b6f1dc2095ba7795c713f6b2be52b00de4e8
+version=0.10.1
+code=19
+note=카메라 26도와 가장 가까운 거리로 시작, 바닥 안내를 더 투명하게, 지도를 눌러 순간 이동, 부서질 때의 파티클 줄임
+com.framewar.app=frame-war-0.10.1.apk 22218797 a49c0cfa6e4f28c80c8037670f1828e9d0d1f50803c02a237eaf85849cefd1fb
+com.framewar.app.dev=frame-war-0.10.1-dev.apk 22135337 590134d1588fcb4757239f49581eb5209e9804b1a99fb857f361c295b9a7b9ba
