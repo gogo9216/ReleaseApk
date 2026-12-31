@@ -1,5 +1,5 @@
-version=0.8.1
-code=15
-note=무너진 건물(폐허)에 다가가면 앱이 꺼지던 오류를 고침
-com.framewar.app=frame-war-0.8.1.apk 22186029 f90df635caeee413d0d9d77d578be032ae04069a53151abf357f3e68d5201792
-com.framewar.app.dev=frame-war-0.8.1-dev.apk 22102569 fbf52cc4c435e5d62b850dc8f1d2d2f63d2b5045b22b2c4916089f1e56fc0188
+version=0.8.2
+code=16
+note=부서진 조각을 밟으면 날아가던 버그 수정, 지도 단추로 여는 전체 지도 창, dev 버전에 버그 신고용 사진 단추
+com.framewar.app=frame-war-0.8.2.apk 22202413 2600b98a76f216e9d110ad755ebd0eed1ba02c49f32cbfe2e67901c16a7df5db
+com.framewar.app.dev=frame-war-0.8.2-dev.apk 22102569 862e6e9ed9f1ed213f81291b64e7d1a906b2102eba390078b2b696a185f72d00
