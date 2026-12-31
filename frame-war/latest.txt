@@ -1,5 +1,5 @@
-version=0.9.0
-code=17
-note=스물다섯 구역이 하나로 이어진 오픈월드(불러오는 화면 없이 걸어서 이동), 착륙장, 온 세상 지도, 떠난 자리로 돌아오기
-com.framewar.app=frame-war-0.9.0.apk 22202413 82bf0f1977c7cea59e75e08ad8602c569f7281fa64590da530871efa3813e849
-com.framewar.app.dev=frame-war-0.9.0-dev.apk 22118953 bfca1b0ee59bb00d6cf730d01e3658ebf82060d4b59e8cbdac13dda26c82a464
+version=0.10.0
+code=18
+note=화면을 전반적으로 밝게, 구역을 열 곳으로 줄이고 지형을 불규칙하게, 앞을 가린 건물과 수송기가 제 모양대로 비침, 개발 버전에 카메라 시점 단추
+com.framewar.app=frame-war-0.10.0.apk 22218797 3037df7d9a6d0a10e0fc272e6f8a78c9c028e54ac5402cf18b2f48224b595cfe
+com.framewar.app.dev=frame-war-0.10.0-dev.apk 22135337 70e062f6e329efd7970dea294d75b6f1dc2095ba7795c713f6b2be52b00de4e8
