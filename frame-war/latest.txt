@@ -1,5 +1,5 @@
-version=0.7.1
-code=13
-note=개발 버전에 최종 보스로 바로 가는 버튼(릴리즈는 0.7.0과 같음)
-com.framewar.app=frame-war-0.7.1.apk 17578013 56ff0f73a4ea29ba25c47c8d1a69e2ddcda62251704339edebfa934f64c4c6a8
-com.framewar.app.dev=frame-war-0.7.1-dev.apk 17478169 161557cdfebe3e0abfbb0783dc1f6838effd451f06d0864bb3bec19e14b7d382
+version=0.8.0
+code=14
+note=배경음을 관현악으로 편곡(실제 관현악기 녹음 사용, 주인공마다 다른 악단)
+com.framewar.app=frame-war-0.8.0.apk 22186029 48f64820366bac283f49cf216ac5a8b07ff0c39276663cdfba6a681b9de0bce8
+com.framewar.app.dev=frame-war-0.8.0-dev.apk 22102569 904e4b4f17a8704d170a302eae3c48376e367b3687fd9308398184d720fe8e4d
