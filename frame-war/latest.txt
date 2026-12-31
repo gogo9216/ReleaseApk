@@ -1,5 +1,5 @@
-version=0.11.0
-code=21
-note=캐릭터 선택 화면에 게임의 3D 로봇이 서서 끌어서 돌려 볼 수 있다. 수송기를 누르면 목록 대신 지도가 뜨고 누른 곳에 내린다
-com.framewar.app=frame-war-0.11.0.apk 22293729 7c222a31d9b8fb2c90f34c0899b0f08c70622e0ad43eafe89c88c2e2ddddb020
-com.framewar.app.dev=frame-war-0.11.0-dev.apk 22210269 318043b8e6cab5e2fe4a8b8a1beb80141720268d135dc93149336bf2bd3099b3
+version=0.12.0
+code=22
+note=제피르 전용 유도 레이저: 휘어 나가 저마다 다른 적을 쫓고, 한 적에게 모이면 초점이 터진다. 능력 단추를 맨 윗줄로 올렸다
+com.framewar.app=frame-war-0.12.0.apk 22310113 4a93ddf145100a669670085f846fa77589b6e17b4899f6bb881ab6d40a018088
+com.framewar.app.dev=frame-war-0.12.0-dev.apk 22210269 f54eb4d9b7bd008e5a3d16b8f59d36dbec6aaab516014ffd262c15e4813ceb0b
