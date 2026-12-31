@@ -1,5 +1,5 @@
-version=0.12.0
-code=22
-note=제피르 전용 유도 레이저: 휘어 나가 저마다 다른 적을 쫓고, 한 적에게 모이면 초점이 터진다. 능력 단추를 맨 윗줄로 올렸다
-com.framewar.app=frame-war-0.12.0.apk 22310113 4a93ddf145100a669670085f846fa77589b6e17b4899f6bb881ab6d40a018088
-com.framewar.app.dev=frame-war-0.12.0-dev.apk 22210269 f54eb4d9b7bd008e5a3d16b8f59d36dbec6aaab516014ffd262c15e4813ceb0b
+version=0.13.0
+code=23
+note=제피르 전용 집속 빔(오래 비출수록 굵고 세진다). 모든 로봇이 걷는다(궤도·부양 다리를 걷는 다리로). 팔에 드는 일반 레이저 제거. 두 팔의 무기를 한 단추로, 방패만 따로
+com.framewar.app=frame-war-0.13.0.apk 22310117 7a8d6627ad21f3ec09cb6db85470b1d9c3667ba7f9318f6d146f75d7e00a6458
+com.framewar.app.dev=frame-war-0.13.0-dev.apk 22226653 ed78d96f57f3719c6a5645a797d8a2c9d0938cfb1fd8b558fabc07d8844725a8
