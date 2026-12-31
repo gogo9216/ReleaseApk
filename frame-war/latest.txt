@@ -1,5 +1,5 @@
-version=0.8.2
-code=16
-note=부서진 조각을 밟으면 날아가던 버그 수정, 지도 단추로 여는 전체 지도 창, dev 버전에 버그 신고용 사진 단추
-com.framewar.app=frame-war-0.8.2.apk 22202413 2600b98a76f216e9d110ad755ebd0eed1ba02c49f32cbfe2e67901c16a7df5db
-com.framewar.app.dev=frame-war-0.8.2-dev.apk 22102569 862e6e9ed9f1ed213f81291b64e7d1a906b2102eba390078b2b696a185f72d00
+version=0.9.0
+code=17
+note=스물다섯 구역이 하나로 이어진 오픈월드(불러오는 화면 없이 걸어서 이동), 착륙장, 온 세상 지도, 떠난 자리로 돌아오기
+com.framewar.app=frame-war-0.9.0.apk 22202413 82bf0f1977c7cea59e75e08ad8602c569f7281fa64590da530871efa3813e849
+com.framewar.app.dev=frame-war-0.9.0-dev.apk 22118953 bfca1b0ee59bb00d6cf730d01e3658ebf82060d4b59e8cbdac13dda26c82a464
