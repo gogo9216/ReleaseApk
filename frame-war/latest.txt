@@ -1,5 +1,5 @@
-version=0.7.0
-code=12
-note=부품마다 따로 입히는 스킨 31가지(위장, 호랑이, 카본, 황금, 네온 벌집, 용비늘, 용암, 은하 등), 장비 화면에서 고르기
-com.framewar.app=frame-war-0.7.0.apk 17561629 2bb4db7f88fd5a71d53adedbbfcb26576c3f7ca0f3b2a501f39fe77bd0cce934
-com.framewar.app.dev=frame-war-0.7.0-dev.apk 17478169 29a2033fb96829853a9fbc061eb50e7768b623f1e9a5d0e955aa6efbabd3a254
+version=0.7.1
+code=13
+note=개발 버전에 최종 보스로 바로 가는 버튼(릴리즈는 0.7.0과 같음)
+com.framewar.app=frame-war-0.7.1.apk 17578013 56ff0f73a4ea29ba25c47c8d1a69e2ddcda62251704339edebfa934f64c4c6a8
+com.framewar.app.dev=frame-war-0.7.1-dev.apk 17478169 161557cdfebe3e0abfbb0783dc1f6838effd451f06d0864bb3bec19e14b7d382
