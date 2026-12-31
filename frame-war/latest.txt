@@ -1,5 +1,5 @@
-version=0.10.2
-code=20
-note=FRAME WAR 첫 화면과 메뉴, 새 시작 그림, 적 두 배, 배경음 기본 19%
-com.framewar.app=frame-war-0.10.2.apk 22293729 6e669c56baa801b381eaf011a0894ccbb062de16d0f8ce772c9575b03065260f
-com.framewar.app.dev=frame-war-0.10.2-dev.apk 22193885 be0eec2ad662147ab8998d1236d03a931039739307f922d1210d5cfadc47a09e
+version=0.11.0
+code=21
+note=캐릭터 선택 화면에 게임의 3D 로봇이 서서 끌어서 돌려 볼 수 있다. 수송기를 누르면 목록 대신 지도가 뜨고 누른 곳에 내린다
+com.framewar.app=frame-war-0.11.0.apk 22293729 7c222a31d9b8fb2c90f34c0899b0f08c70622e0ad43eafe89c88c2e2ddddb020
+com.framewar.app.dev=frame-war-0.11.0-dev.apk 22210269 318043b8e6cab5e2fe4a8b8a1beb80141720268d135dc93149336bf2bd3099b3
