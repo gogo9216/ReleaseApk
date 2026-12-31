@@ -1,5 +1,5 @@
-version=0.10.1
-code=19
-note=카메라 26도와 가장 가까운 거리로 시작, 바닥 안내를 더 투명하게, 지도를 눌러 순간 이동, 부서질 때의 파티클 줄임
-com.framewar.app=frame-war-0.10.1.apk 22218797 a49c0cfa6e4f28c80c8037670f1828e9d0d1f50803c02a237eaf85849cefd1fb
-com.framewar.app.dev=frame-war-0.10.1-dev.apk 22135337 590134d1588fcb4757239f49581eb5209e9804b1a99fb857f361c295b9a7b9ba
+version=0.10.2
+code=20
+note=FRAME WAR 첫 화면과 메뉴, 새 시작 그림, 적 두 배, 배경음 기본 19%
+com.framewar.app=frame-war-0.10.2.apk 22293729 6e669c56baa801b381eaf011a0894ccbb062de16d0f8ce772c9575b03065260f
+com.framewar.app.dev=frame-war-0.10.2-dev.apk 22193885 be0eec2ad662147ab8998d1236d03a931039739307f922d1210d5cfadc47a09e
