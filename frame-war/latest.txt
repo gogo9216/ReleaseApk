@@ -1,5 +1,5 @@
-version=0.13.1
-code=24
-note=화면 속도의 기본값을 1초에 30장으로 낮춰 덜 뜨겁고 배터리가 오래갑니다. 설정에서 60으로 올릴 수 있고, 이미 고른 값은 그대로입니다
-com.framewar.app=frame-war-0.13.1.apk 22310113 ddf5cb8a8db63188f5e85de0666957ae9fd8dda0bb5ef43557c183e97c3d16ad
-com.framewar.app.dev=frame-war-0.13.1-dev.apk 22226649 f8e0ccfe7111882259f52dbf5431b7ca4259db6bc5c3163abbe57b46454dcd44
+version=0.13.2
+code=25
+note=전설 파트가 떨어지면 금빛 기둥이 서고 화면 밖이면 별로 방향과 거리를 가리킨다. 블레이드는 알테어 전용이다.
+com.framewar.app=frame-war-0.13.2.apk 22310117 c4ae97585488f9d57e88653d77139d6ec296efd2b823e73b3123a32e2a9dd583
+com.framewar.app.dev=frame-war-0.13.2-dev.apk 22226653 800cd8100753a3ae764b859be90a5a52219761a8fc04b9c92f1ec4a07270f263
