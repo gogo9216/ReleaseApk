@@ -1,5 +1,5 @@
-version=0.14.0
-code=26
-note=마지막 보스를 부수면 관문이 열려 다음 행성 실바라로 건너갑니다. 빛나는 숲, 걸어 들어가는 호수, 폭포와 떠 있는 섬, 물가의 전망 자리
-com.framewar.app=frame-war-0.14.0.apk 26132553 fd105e208301f8ec694d35a523c8dc46eb434d53fe4b923c49c62da1334628fc
-com.framewar.app.dev=frame-war-0.14.0-dev.apk 26032705 009518418e93d9345d652bc0595cc7c8296f7d6ed3a79e624f50d8165965272a
+version=0.14.1
+code=27
+note=릴리즈 버전에서 새로 시작을 누르면 글과 단추 없이 로봇만 보이던 오류를 고침
+com.framewar.app=frame-war-0.14.1.apk 26132553 5c9a6e1dd81ed09ec0e72cfeb804d704ee1ab6dc407b6760d5e0ec4316e354ca
+com.framewar.app.dev=frame-war-0.14.1-dev.apk 26032705 dbe4a78b52e27edaa220ac8d8be29c9781023d1f9e788922bce7a83dc94162a0
