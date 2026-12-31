@@ -1,5 +1,5 @@
-version=0.6.2
-code=11
-note=25구역의 거대한 변신 최종 보스 '강철제왕 발가르', 더 투명한 플라즈마 보호막, 모든 종류의 파트를 가지고 시작하는 개발 버전, 보스 이름과 알림이 단추에 가리던 것 고침. 같이 하려면 모두 0.6.2여야 함
-com.framewar.app=frame-war-0.6.2.apk 14788363 1e0b0d36bfa7160ea45291627b149628a752f672490f5c65f54a3fe1a48a4cef
-com.framewar.app.dev=frame-war-0.6.2-dev.apk 14688519 181fcf4b92fe6d4a2708ea0503ed026dfdd17c223695d007dae238c305f9fe9e
+version=0.7.0
+code=12
+note=부품마다 따로 입히는 스킨 31가지(위장, 호랑이, 카본, 황금, 네온 벌집, 용비늘, 용암, 은하 등), 장비 화면에서 고르기
+com.framewar.app=frame-war-0.7.0.apk 17561629 2bb4db7f88fd5a71d53adedbbfcb26576c3f7ca0f3b2a501f39fe77bd0cce934
+com.framewar.app.dev=frame-war-0.7.0-dev.apk 17478169 29a2033fb96829853a9fbc061eb50e7768b623f1e9a5d0e955aa6efbabd3a254
