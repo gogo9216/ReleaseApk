@@ -1,5 +1,5 @@
-version=0.8.0
-code=14
-note=배경음을 관현악으로 편곡(실제 관현악기 녹음 사용, 주인공마다 다른 악단)
-com.framewar.app=frame-war-0.8.0.apk 22186029 48f64820366bac283f49cf216ac5a8b07ff0c39276663cdfba6a681b9de0bce8
-com.framewar.app.dev=frame-war-0.8.0-dev.apk 22102569 904e4b4f17a8704d170a302eae3c48376e367b3687fd9308398184d720fe8e4d
+version=0.8.1
+code=15
+note=무너진 건물(폐허)에 다가가면 앱이 꺼지던 오류를 고침
+com.framewar.app=frame-war-0.8.1.apk 22186029 f90df635caeee413d0d9d77d578be032ae04069a53151abf357f3e68d5201792
+com.framewar.app.dev=frame-war-0.8.1-dev.apk 22102569 fbf52cc4c435e5d62b850dc8f1d2d2f63d2b5045b22b2c4916089f1e56fc0188
