@@ -1,5 +1,5 @@
-version=0.13.0
-code=23
-note=제피르 전용 집속 빔(오래 비출수록 굵고 세진다). 모든 로봇이 걷는다(궤도·부양 다리를 걷는 다리로). 팔에 드는 일반 레이저 제거. 두 팔의 무기를 한 단추로, 방패만 따로
-com.framewar.app=frame-war-0.13.0.apk 22310117 7a8d6627ad21f3ec09cb6db85470b1d9c3667ba7f9318f6d146f75d7e00a6458
-com.framewar.app.dev=frame-war-0.13.0-dev.apk 22226653 ed78d96f57f3719c6a5645a797d8a2c9d0938cfb1fd8b558fabc07d8844725a8
+version=0.13.1
+code=24
+note=화면 속도의 기본값을 1초에 30장으로 낮춰 덜 뜨겁고 배터리가 오래갑니다. 설정에서 60으로 올릴 수 있고, 이미 고른 값은 그대로입니다
+com.framewar.app=frame-war-0.13.1.apk 22310113 ddf5cb8a8db63188f5e85de0666957ae9fd8dda0bb5ef43557c183e97c3d16ad
+com.framewar.app.dev=frame-war-0.13.1-dev.apk 22226649 f8e0ccfe7111882259f52dbf5431b7ca4259db6bc5c3163abbe57b46454dcd44
