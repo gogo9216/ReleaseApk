@@ -1,5 +1,5 @@
-version=0.13.2
-code=25
-note=전설 파트가 떨어지면 금빛 기둥이 서고 화면 밖이면 별로 방향과 거리를 가리킨다. 블레이드는 알테어 전용이다.
-com.framewar.app=frame-war-0.13.2.apk 22310117 c4ae97585488f9d57e88653d77139d6ec296efd2b823e73b3123a32e2a9dd583
-com.framewar.app.dev=frame-war-0.13.2-dev.apk 22226653 800cd8100753a3ae764b859be90a5a52219761a8fc04b9c92f1ec4a07270f263
+version=0.14.0
+code=26
+note=마지막 보스를 부수면 관문이 열려 다음 행성 실바라로 건너갑니다. 빛나는 숲, 걸어 들어가는 호수, 폭포와 떠 있는 섬, 물가의 전망 자리
+com.framewar.app=frame-war-0.14.0.apk 26132553 fd105e208301f8ec694d35a523c8dc46eb434d53fe4b923c49c62da1334628fc
+com.framewar.app.dev=frame-war-0.14.0-dev.apk 26032705 009518418e93d9345d652bc0595cc7c8296f7d6ed3a79e624f50d8165965272a
