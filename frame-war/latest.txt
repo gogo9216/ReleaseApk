@@ -1,5 +1,5 @@
-version=0.20.0
-code=42
-note=나무·바위·건물·장식을 모두 새 모델로 바꿈 (실물 스캔 바위와 소품, 새로 지은 건물)
-com.framewar.app=frame-war-0.20.0.apk 28560773 67e0e415b87db9cde9122efa35021bc6d346cb12bc046e9fa67bffae52850505
-com.framewar.app.dev=frame-war-0.20.0-dev.apk 28477309 64be54076f2df940942787b6dfcf33a4d7c31374f6827f14090136ff983b31ab
+version=0.21.0
+code=43
+note=작은 지도의 초록 화살표가 실제로 걷는 길을 따라 안내, 파트의 필요 레벨, 화면 확대·축소 잠금, 알테어 블레이드의 삼연참 제거
+com.framewar.app=frame-war-0.21.0.apk 28577157 1febcb074eaad95eb8c409cd0b37e5b8a96b45291ec6a0c01f26a625cf0beb40
+com.framewar.app.dev=frame-war-0.21.0-dev.apk 28477309 cb055c71552939c521b281fe2afd7923ccc73de7fd87b7fd362af5633dc611ee
