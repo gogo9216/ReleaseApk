@@ -1,5 +1,5 @@
-version=0.16.1
-code=33
-note=돌격 부스터의 단추를 길게 누르고 있으면 그 자리에서 떠올라 둘레를 넓게 본다(짧게 누르면 돌진). 팔에 든 무기는 모두 에너지를 쓰지 않는다
-com.framewar.app=frame-war-0.16.1.apk 26924990 a2979f9ac8279cb17d15558980f29b23d8fc407f4c5eea7fbf5fed1b61b6fb04
-com.framewar.app.dev=frame-war-0.16.1-dev.apk 26825146 43737d1e3ad52fa158a517a5693bdb491231829af1986ad8dcde01ff8bd1446b
+version=0.16.2
+code=34
+note=오버드라이브와 강타 단추를 무기 단추 바로 옆으로 옮겼다
+com.framewar.app=frame-war-0.16.2.apk 26924994 66c9c12143f8007a012a0b082b010aaf3616c350a656bfb1e1c5aedea4a3cfa7
+com.framewar.app.dev=frame-war-0.16.2-dev.apk 26825146 647a025d942e335a4f3e24c7111994a8c642f2fa6584aa0c58ae194cc6925f53
