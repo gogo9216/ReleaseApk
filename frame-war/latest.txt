@@ -1,5 +1,5 @@
-version=0.17.0
-code=36
-note=2막 보스 '숲의 군주 케르누온' 추가. 맞힐 때마다 에너지가 차오르는 알테어 전용 전설 블레이드 '마르지 않는 날' 추가. 그라니트 '대지 강타'는 대기 시간 30초(3배), 피해 약 3.2배
-com.framewar.app=frame-war-0.17.0.apk 26957758 421e5c7a0ac4f569030e3762418e32fc69a0b615a06f9748cc717d954d0907e4
-com.framewar.app.dev=frame-war-0.17.0-dev.apk 26874298 9b7a7a7ce52b0658019fdee4d932b9760ae2ab2175f5c66e970093941dc789be
+version=0.17.1
+code=37
+note=최고 레벨 99. 칩을 다 받은 뒤에는 능력 점수를 하나 더 받음. 3·4막의 고레벨 파트가 다시 켜면 약해지던 오류 수정
+com.framewar.app=frame-war-0.17.1.apk 26957762 1cb51b48ebde153af4aa146dac640d45e07d9a9fec13029cf5850381a2146f93
+com.framewar.app.dev=frame-war-0.17.1-dev.apk 26874298 584275ea984f2d490e0f612d38ae0d3c7c852299c6ce850a6c8cf158ddda013e
