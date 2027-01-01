@@ -1,5 +1,5 @@
-version=0.19.1
-code=41
-note=창고를 모든 캐릭터가 함께 씁니다. 60칸짜리 쪽이 넷이고, 전에 캐릭터마다 넣어 둔 파트는 모두 옮겨집니다
-com.framewar.app=frame-war-0.19.1.apk 27039682 c555ac91e9397a1f381fa8337749daa647c5cf29326e6a9b8f1026b68f928ed9
-com.framewar.app.dev=frame-war-0.19.1-dev.apk 26956218 636f9164ebd339deb6d9a99c7da82a215c40470595ac6dcda4f4c9ebe24002c4
+version=0.20.0
+code=42
+note=나무·바위·건물·장식을 모두 새 모델로 바꿈 (실물 스캔 바위와 소품, 새로 지은 건물)
+com.framewar.app=frame-war-0.20.0.apk 28560773 67e0e415b87db9cde9122efa35021bc6d346cb12bc046e9fa67bffae52850505
+com.framewar.app.dev=frame-war-0.20.0-dev.apk 28477309 64be54076f2df940942787b6dfcf33a4d7c31374f6827f14090136ff983b31ab
