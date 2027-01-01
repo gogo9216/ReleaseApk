@@ -1,5 +1,5 @@
-version=0.15.0
-code=30
-note=셋째 행성 이그나르(화산), 주인공마다 다른 남자 로봇 음성, 에너지 자동 회복을 늦추고 미사일·부스터 소모를 늘림, 처치 시·적중 시 에너지 옵션
-com.framewar.app=frame-war-0.15.0.apk 26651125 08110b4320895a18bfa2494ed72c8fd8b9faefa004463fc06d1160c05fe3bea9
-com.framewar.app.dev=frame-war-0.15.0-dev.apk 26567661 7ca4d2e4a4c698562ccc964b8e40b8da77797edfec9760669bc3da2d07d95d53
+version=0.15.1
+code=31
+note=에너지 자동 회복이 5배 이상 느려졌다. 수리 키트와 에너지 셀은 6초에 걸쳐 서서히 채운다. 에너지가 바닥나 꺼진 방패는 다시 켤 때까지 꺼져 있다
+com.framewar.app=frame-war-0.15.1.apk 26651125 3b784efcafa69bd4db4bc06832af31663aa32b83e976ea13c85d499f7b860c0c
+com.framewar.app.dev=frame-war-0.15.1-dev.apk 26567661 8421d75f4b87b7c73e60fd46457faad70f6f30eca66a2464fd98ff0e7c6e44c6
