@@ -1,5 +1,5 @@
-version=0.14.2
-code=28
-note=릴리즈에서는 찾은 착륙장으로만 순간 이동, 찾은 착륙장을 지도에 따로 표시, 블레이드 범위 축소, 내구도와 에너지의 자동 회복을 아주 느리게
-com.framewar.app=frame-war-0.14.2.apk 26132553 f34f9a1ee561eb01e8e132b1cfebc2d2deeaf11200990d5db0e877e878be6726
-com.framewar.app.dev=frame-war-0.14.2-dev.apk 26032709 ca88ee52e4287a25fce1d856bf257da8e630de8adcfe855bde0740de0a816bae
+version=0.14.3
+code=29
+note=방패를 단추로 켜고 끄는 에너지 보호막으로 바꿈: 맞으면 체력 대신 에너지가 줄고 시간이 지나도 꺼지지 않음. 에너지가 모자라면 영어 음성으로 알림
+com.framewar.app=frame-war-0.14.3.apk 26187465 9b8a0e7b3a8e772e3c28ee57dfe8fa4425af1f6faecea64ae10249fe7db4ab3f
+com.framewar.app.dev=frame-war-0.14.3-dev.apk 26104001 bdb7cde7be0214561208f258027751dfbbf53cd03e14ba9b29dd7e465dfaf633
