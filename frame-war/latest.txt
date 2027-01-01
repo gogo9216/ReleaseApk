@@ -1,5 +1,5 @@
-version=0.15.1
-code=31
-note=에너지 자동 회복이 5배 이상 느려졌다. 수리 키트와 에너지 셀은 6초에 걸쳐 서서히 채운다. 에너지가 바닥나 꺼진 방패는 다시 켤 때까지 꺼져 있다
-com.framewar.app=frame-war-0.15.1.apk 26651125 3b784efcafa69bd4db4bc06832af31663aa32b83e976ea13c85d499f7b860c0c
-com.framewar.app.dev=frame-war-0.15.1-dev.apk 26567661 8421d75f4b87b7c73e60fd46457faad70f6f30eca66a2464fd98ff0e7c6e44c6
+version=0.16.0
+code=32
+note=4막 바다의 행성 탈라사. 귀환한 자리로 돌아가는 양자 비컨. 알테어는 전용 프로그램 '에너지 방패'를 설치해야 보호막을 켠다. 알테어의 강습 연참, 그라니트의 미사일 폭풍, 제피르의 전자기 폭발을 뺐다. 제피르의 두 팔 무기는 에너지를 쓰지 않는다
+com.framewar.app=frame-war-0.16.0.apk 26924994 5ab3ca62dbad6e9c51026ff0a76bdd13d01a360b6d3cfa5557108bc93c89de95
+com.framewar.app.dev=frame-war-0.16.0-dev.apk 26825146 fa034aa982ccca132a0ee80d082912096cd7e65017a102a3290559e71072a6b7
