@@ -1,5 +1,5 @@
-version=0.18.1
-code=39
-note=어깨 무기가 깨어난 적을 스스로 쏨. 주황 단추는 켜기와 끄기만 함. 에너지 30%는 기술과 방패 몫으로 남김
-com.framewar.app=frame-war-0.18.1.apk 26990530 863665d8b9fde48d1d798952b70908bfa411687318f62919a529310c58270c1f
-com.framewar.app.dev=frame-war-0.18.1-dev.apk 26907066 41f0574c91abe9e975dd8e4200264c021d11963e3334f4ea3cad0b86c9c41ce8
+version=0.19.0
+code=40
+note=4막 보스 '심연의 군주 크라켄'과 엔딩. 크라켄을 부수면 엔딩이 나오고 첫 화면으로 돌아갑니다. 3막 보스의 지나치게 아프던 불길을 약하게 고쳤습니다
+com.framewar.app=frame-war-0.19.0.apk 27039682 e2026ac6e62713511540487c2009ec0625c0e4ef947e7dead5a9feedcf791b5d
+com.framewar.app.dev=frame-war-0.19.0-dev.apk 26956218 0976c2fce5e232655bc073bbd58a56405b007e380f7a0e48d30869c6d2769bd1
