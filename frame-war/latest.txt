@@ -1,5 +1,5 @@
-version=0.17.1
-code=37
-note=최고 레벨 99. 칩을 다 받은 뒤에는 능력 점수를 하나 더 받음. 3·4막의 고레벨 파트가 다시 켜면 약해지던 오류 수정
-com.framewar.app=frame-war-0.17.1.apk 26957762 1cb51b48ebde153af4aa146dac640d45e07d9a9fec13029cf5850381a2146f93
-com.framewar.app.dev=frame-war-0.17.1-dev.apk 26874298 584275ea984f2d490e0f612d38ae0d3c7c852299c6ce850a6c8cf158ddda013e
+version=0.18.0
+code=38
+note=3막 보스 '용광로의 군주 파프니르' 추가. 강철 용과 날개 달린 거신으로 변신하고, 하늘로 떠올라 덮침. 개발 버전은 이그나르의 보스 단추로 바로 만날 수 있음
+com.framewar.app=frame-war-0.18.0.apk 26990530 befc3bc725b121aa0957f46c38f11484731a31c548fbb6929b1f79086a8e404b
+com.framewar.app.dev=frame-war-0.18.0-dev.apk 26907066 8592a652aec461f88d09512b9c3f54e6777680fff73a4f55ca07e5f69e1b44f7
