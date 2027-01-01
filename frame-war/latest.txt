@@ -1,5 +1,5 @@
-version=0.16.3
-code=35
-note=그라니트와 제피르도 돌격 부스터를 달고 시작한다. 등이 비어 있던 캐릭터에게도 하나씩 달아 준다
-com.framewar.app=frame-war-0.16.3.apk 26924994 4f9100666dbea289fe05a2c5ec6e5e42da34f372c9ffce5117364dc42d9b8011
-com.framewar.app.dev=frame-war-0.16.3-dev.apk 26825146 8b48ef9aaa20f42a68677ee326722ab9293b9414770bbe389c863d84ff51133a
+version=0.17.0
+code=36
+note=2막 보스 '숲의 군주 케르누온' 추가. 맞힐 때마다 에너지가 차오르는 알테어 전용 전설 블레이드 '마르지 않는 날' 추가. 그라니트 '대지 강타'는 대기 시간 30초(3배), 피해 약 3.2배
+com.framewar.app=frame-war-0.17.0.apk 26957758 421e5c7a0ac4f569030e3762418e32fc69a0b615a06f9748cc717d954d0907e4
+com.framewar.app.dev=frame-war-0.17.0-dev.apk 26874298 9b7a7a7ce52b0658019fdee4d932b9760ae2ab2175f5c66e970093941dc789be
