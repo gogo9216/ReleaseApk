@@ -1,5 +1,5 @@
-version=0.21.0
-code=43
-note=작은 지도의 초록 화살표가 실제로 걷는 길을 따라 안내, 파트의 필요 레벨, 화면 확대·축소 잠금, 알테어 블레이드의 삼연참 제거
-com.framewar.app=frame-war-0.21.0.apk 28577157 1febcb074eaad95eb8c409cd0b37e5b8a96b45291ec6a0c01f26a625cf0beb40
-com.framewar.app.dev=frame-war-0.21.0-dev.apk 28477309 cb055c71552939c521b281fe2afd7923ccc73de7fd87b7fd362af5633dc611ee
+version=0.21.1
+code=44
+note=공유 창고에 고철도 맡기고 찾기(모든 캐릭터가 함께 씀), 창고 화면 배치 다듬기
+com.framewar.app=frame-war-0.21.1.apk 28577157 d8e42173c16d18859c2085aba858a17567007664d82628cb35c4850267b9f40f
+com.framewar.app.dev=frame-war-0.21.1-dev.apk 28477313 6c6a8982b79f7125f1c009cef34e5c6f1fe21654f7d026cab970af0cb5277312
