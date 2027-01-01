@@ -1,5 +1,5 @@
-version=0.18.0
-code=38
-note=3막 보스 '용광로의 군주 파프니르' 추가. 강철 용과 날개 달린 거신으로 변신하고, 하늘로 떠올라 덮침. 개발 버전은 이그나르의 보스 단추로 바로 만날 수 있음
-com.framewar.app=frame-war-0.18.0.apk 26990530 befc3bc725b121aa0957f46c38f11484731a31c548fbb6929b1f79086a8e404b
-com.framewar.app.dev=frame-war-0.18.0-dev.apk 26907066 8592a652aec461f88d09512b9c3f54e6777680fff73a4f55ca07e5f69e1b44f7
+version=0.18.1
+code=39
+note=어깨 무기가 깨어난 적을 스스로 쏨. 주황 단추는 켜기와 끄기만 함. 에너지 30%는 기술과 방패 몫으로 남김
+com.framewar.app=frame-war-0.18.1.apk 26990530 863665d8b9fde48d1d798952b70908bfa411687318f62919a529310c58270c1f
+com.framewar.app.dev=frame-war-0.18.1-dev.apk 26907066 41f0574c91abe9e975dd8e4200264c021d11963e3334f4ea3cad0b86c9c41ce8
