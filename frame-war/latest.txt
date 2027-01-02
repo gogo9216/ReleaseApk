@@ -1,5 +1,5 @@
-version=0.27.0
-code=50
-note=그라니트 망치 동작이 상황에 맞게 아홉 가지로. 기지 곁의 못 찾은 착륙장을 누르면 기지로 가던 오류 고침
-com.framewar.app=frame-war-0.27.0.apk 75632785 cd80c34fe835f7fbc843c652c0b906e76d5a62b18199112f4e4cd48ef6e360c2
-com.framewar.app.dev=frame-war-0.27.0-dev.apk 75549321 68469d5b48d865624a35a08cede5c3e3281eee97e8f459ce6c839de2cb15f4b7
+version=0.28.0
+code=51
+note=알테어의 칼 동작이 상황에 맞게 열다섯 가지로. 점프와 이어지는 칼 동작 추가
+com.framewar.app=frame-war-0.28.0.apk 75649169 da12cb3452fa1bf9fb5b383ed5244456fe10de2bd43de2c71a733253df99807d
+com.framewar.app.dev=frame-war-0.28.0-dev.apk 75549321 306e489f917e23fa99295453725acdf000c9b6fab0d31cd887ccbb3f140656c8
