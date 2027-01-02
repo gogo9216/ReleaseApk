@@ -1,5 +1,5 @@
-version=0.28.1
-code=52
-note=방패와 점프 단추의 자리를 서로 바꿨습니다
-com.framewar.app=frame-war-0.28.1.apk 75649165 9a2dd9bda090801426db9f8dc9ae45ee2b68350edc86edb7d141bfcfedd86dda
-com.framewar.app.dev=frame-war-0.28.1-dev.apk 75549317 b4841d80051b9221b07d4cf4e53ae6f849cb638076827e33254fbc8667e844a2
+version=0.29.0
+code=53
+note=제피르 전용 양손 무기 레이저 채찍 추가. 같이 하기는 0.29.0끼리만 됩니다
+com.framewar.app=frame-war-0.29.0.apk 75649169 99834fc23d3aa72a901f6acef3686d237b7681ec1565c386e0760c0d1aa704e8
+com.framewar.app.dev=frame-war-0.29.0-dev.apk 75565705 501ef70cecd50797338e83945b5f91c5e68062c7c75a9c7aef559075153a19c5
