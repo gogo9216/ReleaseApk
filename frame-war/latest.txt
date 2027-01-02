@@ -1,5 +1,5 @@
-version=0.24.0
-code=47
-note=마을 건물을 오래 공격하면 금이 가고 무너집니다. 잔해를 밟고 지나갈 수 있고 같이하기에서도 함께 무너집니다
-com.framewar.app=frame-war-0.24.0.apk 75501709 5971989ba58825c6e3e7107c5cce315f6c4de5fc0f472f8e255e05e929ec04a0
-com.framewar.app.dev=frame-war-0.24.0-dev.apk 75418249 f494821cc3d16e8701a126d430c04f9798d4fcf49137b5f74c7e4ce13f3fa641
+version=0.25.0
+code=48
+note=3막(이그나르) 전용 중간 보스 4종: 브론테스·켈로네·살라만드라·피닉스
+com.framewar.app=frame-war-0.25.0.apk 75567245 9a002d3c6ddc267d1177c00109a59e6f4cb4fd2f599f6df775ff3d29cc6e3d0b
+com.framewar.app.dev=frame-war-0.25.0-dev.apk 75467401 8723ec27139f5e8462ef9290195c9c43dfa4f853a887f88acba512ebf1f58949
