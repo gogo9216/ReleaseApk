@@ -1,5 +1,5 @@
-version=0.28.0
-code=51
-note=알테어의 칼 동작이 상황에 맞게 열다섯 가지로. 점프와 이어지는 칼 동작 추가
-com.framewar.app=frame-war-0.28.0.apk 75649169 da12cb3452fa1bf9fb5b383ed5244456fe10de2bd43de2c71a733253df99807d
-com.framewar.app.dev=frame-war-0.28.0-dev.apk 75549321 306e489f917e23fa99295453725acdf000c9b6fab0d31cd887ccbb3f140656c8
+version=0.28.1
+code=52
+note=방패와 점프 단추의 자리를 서로 바꿨습니다
+com.framewar.app=frame-war-0.28.1.apk 75649165 9a2dd9bda090801426db9f8dc9ae45ee2b68350edc86edb7d141bfcfedd86dda
+com.framewar.app.dev=frame-war-0.28.1-dev.apk 75549317 b4841d80051b9221b07d4cf4e53ae6f849cb638076827e33254fbc8667e844a2
