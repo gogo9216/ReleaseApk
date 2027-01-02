@@ -1,5 +1,5 @@
-version=0.22.0
-code=45
-note=행성을 오가다 메모리가 가득 차 꺼지던 문제를 고침, 실바라의 중간 보스 넷, 몹은 더 많이 아이템은 절반으로, 여럿이 모이면 적이 더 세짐
-com.framewar.app=frame-war-0.22.0.apk 28626309 5d295f387a7c32e7b3b496f83d29cd64927ba673c30e696edaea6d4c43cfde54
-com.framewar.app.dev=frame-war-0.22.0-dev.apk 28542845 6d8f6315480b0ab93fd6269854f190f284aa4e9f89e131688b61fc89e9ed2847
+version=0.23.0
+code=46
+note=이야기 영상 다섯 편(영어 나레이션과 효과음), 회피 대신 점프, 보스의 가슴을 겨누는 사격과 맞을 때의 반동
+com.framewar.app=frame-war-0.23.0.apk 75485325 91c668ea0e8edd6946911900a0cd111c0794a2f37f9a810a61c994f472a8f48d
+com.framewar.app.dev=frame-war-0.23.0-dev.apk 75401865 e7489f5b8c97938e2bd4552a1a5ae77c3a68ad2462dd3fe07c4d4d8e3d56d3d5
