@@ -1,5 +1,5 @@
-version=0.26.0
-code=49
-note=4막 탈라사의 중간 보스 4종 추가(난파선 소라게 · 톱상어 기사 · 천둥 갯가재 · 심해의 등불), 화산과 바다 행성의 보이지 않는 벽 제거. 같이 하기는 0.26.0끼리만 됩니다
-com.framewar.app=frame-war-0.26.0.apk 75632781 0cb681ae7e1d7f4fbed8620a7f6ef603be98d2c99b4e2199bcf87f5e0c5f507e
-com.framewar.app.dev=frame-war-0.26.0-dev.apk 75549321 23266278dbcccb15d8fd7607f9e6ae264d0ba2047da0a0cf1a46d56be7d426b2
+version=0.27.0
+code=50
+note=그라니트 망치 동작이 상황에 맞게 아홉 가지로. 기지 곁의 못 찾은 착륙장을 누르면 기지로 가던 오류 고침
+com.framewar.app=frame-war-0.27.0.apk 75632785 cd80c34fe835f7fbc843c652c0b906e76d5a62b18199112f4e4cd48ef6e360c2
+com.framewar.app.dev=frame-war-0.27.0-dev.apk 75549321 68469d5b48d865624a35a08cede5c3e3281eee97e8f459ce6c839de2cb15f4b7
