@@ -1,5 +1,5 @@
-version=0.25.0
-code=48
-note=3막(이그나르) 전용 중간 보스 4종: 브론테스·켈로네·살라만드라·피닉스
-com.framewar.app=frame-war-0.25.0.apk 75567245 9a002d3c6ddc267d1177c00109a59e6f4cb4fd2f599f6df775ff3d29cc6e3d0b
-com.framewar.app.dev=frame-war-0.25.0-dev.apk 75467401 8723ec27139f5e8462ef9290195c9c43dfa4f853a887f88acba512ebf1f58949
+version=0.26.0
+code=49
+note=4막 탈라사의 중간 보스 4종 추가(난파선 소라게 · 톱상어 기사 · 천둥 갯가재 · 심해의 등불), 화산과 바다 행성의 보이지 않는 벽 제거. 같이 하기는 0.26.0끼리만 됩니다
+com.framewar.app=frame-war-0.26.0.apk 75632781 0cb681ae7e1d7f4fbed8620a7f6ef603be98d2c99b4e2199bcf87f5e0c5f507e
+com.framewar.app.dev=frame-war-0.26.0-dev.apk 75549321 23266278dbcccb15d8fd7607f9e6ae264d0ba2047da0a0cf1a46d56be7d426b2
