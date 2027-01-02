@@ -1,5 +1,5 @@
-version=0.21.1
-code=44
-note=공유 창고에 고철도 맡기고 찾기(모든 캐릭터가 함께 씀), 창고 화면 배치 다듬기
-com.framewar.app=frame-war-0.21.1.apk 28577157 d8e42173c16d18859c2085aba858a17567007664d82628cb35c4850267b9f40f
-com.framewar.app.dev=frame-war-0.21.1-dev.apk 28477313 6c6a8982b79f7125f1c009cef34e5c6f1fe21654f7d026cab970af0cb5277312
+version=0.22.0
+code=45
+note=행성을 오가다 메모리가 가득 차 꺼지던 문제를 고침, 실바라의 중간 보스 넷, 몹은 더 많이 아이템은 절반으로, 여럿이 모이면 적이 더 세짐
+com.framewar.app=frame-war-0.22.0.apk 28626309 5d295f387a7c32e7b3b496f83d29cd64927ba673c30e696edaea6d4c43cfde54
+com.framewar.app.dev=frame-war-0.22.0-dev.apk 28542845 6d8f6315480b0ab93fd6269854f190f284aa4e9f89e131688b61fc89e9ed2847
